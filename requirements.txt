@@ -1,0 +1,7 @@
+tensorflow>=2.12
+opencv-python>=4.7
+numpy
+scikit-learn
+matplotlib
+pillow
+ultralytics>=8.0      # only needed for the YOLOv8 approach
