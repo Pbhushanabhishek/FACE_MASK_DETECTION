@@ -168,4 +168,4 @@ Released under the MIT License. Add a `LICENSE` file (GitHub offers an MIT templ
 
 ## Author
 
-**[Your Name]** · [GitHub](https://github.com/<your-username>) · [LinkedIn](https://www.linkedin.com/in/<your-profile>)
+**[PULIPATI BHUSHAN ABHISHEK JOSH]** · [GitHub](https://github.com/Pbhushanabhishek) · 
